@@ -2,6 +2,8 @@
 
 A spoiler-safe personal map of Leonida for GTA VI. You record unique weapons, cars, events and more, then share single pins with friends.
 
+**Live map:** https://azraehl.github.io/leonida-explorer/ (send this address to your friends)
+
 ## Run it
 
 ```bash
@@ -90,6 +92,14 @@ Like pin links, card links only work for friends once the map is hosted publicly
 ## Your data
 
 Pins, your card and your friends list are saved in this browser only. Use **⋯ → Export backup** regularly, and **Import backup** to restore them or move them to another device. Importing merges with what you already have (the newer copy of each pin wins) and never deletes anything.
+
+## Publishing changes
+
+The live map is served by GitHub Pages from the `main` branch. Commit and push, and the site updates within a minute or two:
+
+```bash
+git add -A && git commit -m "Describe the change" && git push
+```
 
 ## Tests
 
