@@ -1,0 +1,9 @@
+# Source scan of the official PDF: only used to build the overlays, not by the app
+assets/leonida-map.jpg
+*.pdf
+# Local tool settings
+.claude/
+.DS_Store
+node_modules/
+# Internal planning notes (local paths)
+docs/
